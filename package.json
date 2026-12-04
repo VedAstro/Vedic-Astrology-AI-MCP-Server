@@ -1,23 +1,47 @@
 {
   "name": "vedastro-mcp-server",
   "version": "1.0.0",
-  "type": "module",
+  "description": "MCP adapter for the VedAstro Vedic astrology REST API",
   "private": true,
-  "main": "dist/src/functions/*.js",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "vedastro-mcp": "./dist/src/stdio.js"
+  },
+  "files": [
+    "dist/src",
+    "docs",
+    "LICENSE",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VedAstro/Vedic-Astrology-AI-MCP-Server.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "vedastro",
+    "vedic-astrology",
+    "jyotish",
+    "horoscope",
+    "numerology",
+    "dasa"
+  ],
   "scripts": {
     "build": "tsc",
-    "start": "npm run build && func start"
-  },
-  "dependencies": {
-    "@azure/functions": "^4.6.0",
-    "@modelcontextprotocol/sdk": "latest",
-    "zod": "^4.3.6"
+    "start": "node dist/src/stdio.js",
+    "test": "npm run build && node --test tests/*.test.mjs"
   },
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
+    "@types/node": "^22.19.19",
     "typescript": "^5.7.0"
   }
 }

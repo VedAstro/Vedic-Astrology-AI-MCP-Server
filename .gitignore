@@ -1,43 +1,10 @@
-# Azure Functions
-local.settings.json
-__blobstorage__
-__queuestorage__
-__azurite_db*__.json
-
-# Dependencies
 node_modules/
-
-# Build output
 dist/
-*.js.map
-
-# TypeScript cache
-*.tsbuildinfo
-
-# Environment variables
+obj/
 .env
-.env.local
-.env.*.local
-
-# Logs
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+.env.*
+local.settings.json
 *.log
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# OS
+*.tsbuildinfo
 .DS_Store
 Thumbs.db
-
-# Compiled JavaScript (if you want to regenerate on each build)
-# Uncomment these if you don't want compiled JS in the repo:
-# dist/
-# *.js
-# !*.config.js
